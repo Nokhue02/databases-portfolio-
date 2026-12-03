@@ -75,7 +75,7 @@ My personal profile, initial expectations, and learning goals can be found below
 - [Rachel Nokutenda Machiya](https://github.com/Nokhue02/databases-portfolio-)
 - [Tashinga Chiketa](https://github.com/tchiketa/database-portfolio)
 - [Trevor Muswere](https://github.com/tmuswere/database-portfolio)
-- [Tinashe Chigasa](https://github.com/TinasheSChigasa/databases-portfolio)
+- [Tinashe Chigasa](https://github.com/TinasheSChigasa/Databases-Portfolio)
 
 ---
 
