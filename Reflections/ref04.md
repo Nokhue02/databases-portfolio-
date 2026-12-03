@@ -24,4 +24,4 @@ Overall, Module 4 helped me understand the importance of database integrity, aut
 
 Most importantly, this module taught me that getting an error is not always a bad thing. In some situations, an error is actually evidence that the database is functioning correctly and enforcing its rules.
 
-Moving forward, I want to become more confident in identifying and resolving errors independently, paying closer attention to small details in my code and understanding why a database behaves in a particular way instead of simply focusing on completing the tasks.
+Moving forward, I want to become more confident in identifying and resolving errors independently, paying closer attention to small details in my code and understanding why a database behaves in a particular way instead of simply focusing on completing the tasks.n
