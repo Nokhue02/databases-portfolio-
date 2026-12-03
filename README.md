@@ -67,5 +67,9 @@ My personal profile and expectations, you can find [here](Module01/README.md#tas
   [Reflection 2](Reflections/ref02.md)
 - [Module 3](https://github.com/Nokhue02/databases-portfolio-/tree/main/Module03),
   [Reflection 3](Reflections/ref03.md)
+  [Reflection 4](Reflections/ref04.md)
+  [Reflection 5](Reflections/ref05.md)
+  [Reflection 6a](Reflections/ref06a.md)
+  [Reflection 6b](Reflections/ref06b.md)
 >>>>>>> f1bf74af5c952f00b63f1d8fff7dfbb90d581f80
 
