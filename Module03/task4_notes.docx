@@ -1,12 +1,12 @@
-# Task 4: One Query, From Relational Algebra to SQL
+Task 4: One Query, From Relational Algebra to SQL
 
-### 1. Introduction
+1. Introduction
 
 The purpose of this task was to demonstrate how an SQL query can be represented using relational algebra. Relational algebra provides a mathematical way of describing database operations, while SQL is used to execute these operations in a relational database.
 
 For this task, I selected a query from the Frachtflow warehouse database that retrieves customers associated with late orders.
 
-### 2. SQL Query
+ 2. SQL Query
 
 The following SQL query was used:
 
@@ -22,7 +22,7 @@ WHERE o.status = 'late';
 
 The query joins the orders and customer tables using the customer_id column. It then filters the records to include only orders with a status of 'late' and returns the customer ID and customer name.
 
-### 3. Relational Algebra Expression
+3. Relational Algebra Expression
 
 The SQL query can be represented using the following relational algebra expression:
 
@@ -60,7 +60,7 @@ The SQL query first connects orders with their corresponding customers, filters 
 
 One important distinction is that SQL may return duplicate customer rows when a customer has multiple late orders, whereas traditional relational algebra uses set semantics and removes duplicates. Adding DISTINCT to the SQL query would make its result match the relational algebra expression exactly under set semantics.
 
-### 5. Verification of the SQL Query
+5. Verification of the SQL Query
 
 The SQL query was entered into SQLite using the Frachtflow warehouse database.
 
@@ -73,7 +73,7 @@ To confirm that the SQL matches the relational algebra expression, the following
 - Only the customer_id and name columns are displayed.
 - Duplicate handling is consistent between the two representations.
 
-### 6. Conclusion
+6. Conclusion
 
 This task demonstrated the relationship between relational algebra and SQL.
 

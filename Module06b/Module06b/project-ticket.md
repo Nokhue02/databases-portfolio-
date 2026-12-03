@@ -1,0 +1,5 @@
+Project Ticket
+
+Project: Machine Performance and Maintenance Monitoring System**
+
+The main user of this system is a production manager who needs to monitor machine performance and identify potential maintenance problems before they affect production. Currently, machine readings and production records may be difficult to analyse together, making it harder to identify machines requiring attention. The database will help the production manager decide which machines should be inspected or scheduled for maintenance. The first query the database must answer is: "Which machines have recorded vibration levels above the acceptable threshold during the last 24 hours?" The data will come from machine sensors, including timestamps, machine IDs and vibration readings. If real sensor data is unavailable, a Python script will generate reproducible sample readings using a fixed random seed. SQLite will store operational data, while DuckDB and Parquet may be used for historical analysis.
